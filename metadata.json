@@ -1,0 +1,6 @@
+{
+  "name": "مكتبة مسك | كتالوج الأدوات المكتبية والمدرسية",
+  "description": "كل ما تحتاجه لدراستك ومكتبك في مكان واحد — كتالوج مكتبة مسك للأدوات المكتبية والمدرسية والهندسية والفنية مع الطلب المباشر عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
